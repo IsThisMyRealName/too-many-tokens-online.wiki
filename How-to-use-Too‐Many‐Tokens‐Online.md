@@ -26,4 +26,4 @@
 
    b. **Having Too Many Tokens on Newly Placed Tokens:**
    
-      To apply wildcards to a prototype token, drag a token to a scene and select it. Ensure that only one token is selected. Execute the macro and select a creature whose images you want. Click "Select Wildcards" and fine-tune your selection if desired. When you are satisfied, press "Assign Too-Many-Tokens to prototype token". Drag the actor to the scene, and newly created tokens for this actor are now randomized.
+      To apply wildcards to a prototype token, drag a token to a scene and select it. Ensure that only one token is selected. Execute the macro and select a creature whose images you want. Click "Select Wildcards" and fine-tune your selection if desired. When you are satisfied, press "Assign Too-Many-Tokens to prototype token" or "Assign Too-Many-Tokens to prototype token and update actor image" to also update the actor image. Drag the actor to the scene, and newly created tokens for this actor are now randomized.
