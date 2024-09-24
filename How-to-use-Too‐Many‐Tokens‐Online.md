@@ -18,7 +18,7 @@
 
       After selecting the creature, press "Select Wildcards". This will open a new window where you can fine-tune what type of tokens you want.
 
-      ![Token Selection Window](https://github.com/IsThisMyRealName/too-many-online-tokens/assets/18038861/3d63b372-241d-49e6-9dd5-3d6ae7190296)
+      ![Token Selection Window](https://github.com/user-attachments/assets/697ded0d-32ec-48d4-9470-6738c3e1ccb0)
 
       You can either select nothing or choose the attributes you want, like "Gnome" and "Ranged" to get only Gnomes with ranged weapons. To see the possible tokens, you can make the selection on [https://toomanytokens.com/](https://toomanytokens.com/).
 
